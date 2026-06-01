@@ -1,0 +1,33 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Donar Dinero</title>
+    <link rel="stylesheet" href="Opciones2.css">
+</head>
+<body>
+
+    <h2>Registro: Aporte Económico</h2>
+    
+    <form action="Dinero.php" method="POST">
+        <input type="hidden" name="categoria" value="Dinero">
+
+        <label>Tu Nombre:</label><br>
+        <input type="text" name="nombre" placeholder="Escribe tu nombre" required><br><br>
+        
+        <label>Ubicación / Dirección:</label><br>
+<input type="text" name="ubicacion" required><br>
+
+
+        
+        <br><br>
+
+        <label>Monto a donar ($):</label><br>
+        <input type="number" name="detalle" required>
+    
+        <br><br>
+
+        <input type="submit" id="boton" name="btn_enviar" value="Confirmar Donación">
+    </form>
+
+</body>
+</html>

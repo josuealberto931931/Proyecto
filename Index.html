@@ -1,0 +1,25 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Donaciones</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <h1>Donaciones</h1>
+    <p>Selecciona a quién deseas ayudar:</p>
+    
+    <form action="Niños.php" method="POST">
+        <input type="hidden" name="tipo_ayuda" value="Niños">
+        <input type="submit" id="boton" name="btn_ninos" value="Ayudar a Niños">
+    </form>
+
+    <br>
+
+    <form action="Adultos.php" method="POST">
+        <input type="hidden" name="tipo_ayuda" value="Adultos">
+        <input type="submit" id="boton" name="btn_adultos" value="Ayudar a Adultos">
+    </form>
+
+</body>
+</html>

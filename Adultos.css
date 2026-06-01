@@ -1,0 +1,33 @@
+body {
+    background-color: #f8fafc;
+    font-family: sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+h1 {
+    color: #1e293b;
+    margin-bottom: 10px; 
+    font-weight: 700;    
+}
+
+p {
+    color: #475569;
+    margin-top: 5px;
+    margin-bottom: 25px; 
+    font-style: italic; 
+}
+
+#boton {
+    background-color: #0f172a;
+    color: white;   
+    border: 1px solid #1e293b; 
+    padding: 12px 30px;
+    font-size: 15px;   
+    letter-spacing: 0.5px;
+    border-radius: 4px;     
+    cursor: pointer;   
+}
+
+#boton:hover {
+    background-color: #334155;
+}

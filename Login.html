@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso - Plataforma de Donaciones</title>
+    <style>
+        /* Diseño Minimalista y Robusto */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .login-container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 320px;
+            text-align: center;
+        }
+        h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+        .input-group {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+        input[type="text"], input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #cccccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #2ecc71; /* Verde intuitivo para donación/éxito */
+            border: none;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #27ae60;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-container">
+    <h2>Iniciar Sesión</h2>
+    <form id="loginForm" action="index.php" method="POST" onsubmit="return validarLogin()">
+        <div class="input-group">
+            <label for="usuario">Usuario:</label>
+            <input type="text" id="usuario" name="usuario" placeholder="Ej: josue">
+        </div>
+        <div class="input-group">
+            <label for="password">Contraseña:</label>
+            <input type="password" id="password" name="password" placeholder="••••••••">
+        </div>
+        <button type="submit">Ingresar</button>
+    </form>
+</div>
+
+<script>
+function validarLogin() {
+    var user = document.getElementById("usuario").value;
+    var pass = document.getElementById("password").value;
+
+    // Validación 1: Campos vacíos
+    if (user.trim() === "" || pass.trim() === "") {
+        alert("⚠️ Por favor, completa todos los campos.");
+        return false; // Evita que el formulario se envíe
+    }
+
+    // Validación 2: Credenciales de prueba fijas para la defensa
+    if (user === "admin" && pass === "1234") {
+        alert("¡Bienvenido al sistema de Donaciones de Víveres! 🎉");
+        return true; // Permite pasar al index.php
+    } else {
+        alert("❌ Usuario o contraseña incorrectos. Inténtalo de nuevo.");
+        return false; // Bloquea el envío
+    }
+}
+</script>
+
+</body>
+</html>

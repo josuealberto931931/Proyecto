@@ -1,0 +1,31 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Donar Comida</title>
+    <link rel="stylesheet" href="Opciones.css">
+</head>
+<body>
+
+    <h2>Registro: Donación de Alimentos</h2>
+    
+    <form action="procesar.php" method="POST">
+        <input type="hidden" name="categoria" value="Comida">
+
+        <label>Tu Nombre:</label><br>
+        <input type="text" name="nombre" placeholder="Escribe tu nombre" required><br><br>
+        <label>Ubicación / Dirección:</label><br>
+<input type="text" name="ubicacion" required><br><br>
+
+
+        <label>Alimentos que vas a aportar:</label><br>
+        <input type="text" name="detalle" required><br><br>
+        <label>Cantidad:</label><br>
+        <input type="number" name="cantidad" min="1" value="1" required>
+        
+        <br><br>
+
+        <input type="submit" id="boton" name="btn_enviar" value="Confirmar Donación">
+    </form>
+
+</body>
+</html>

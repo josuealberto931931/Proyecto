@@ -1,0 +1,36 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Donar Ropa</title>
+    <link rel="stylesheet" href="Opciones2.css">
+</head>
+<body>
+
+    <h2>Donación de Ropa </h2>
+    
+    <form action="procesar.php" method="POST">
+        <input type="hidden" name="categoria" value="Ropa (Adultos)">
+
+        <label>Tu Nombre:</label><br>
+        <input type="text" name="nombre" placeholder="Escribe tu nombre" required><br><br>
+        
+        <label>Ubicación / Dirección:</label><br>
+<input type="text" name="ubicacion" required><br>
+
+        <br><br>
+
+        <label>¿Qué prendas vas a donar?</label><br>
+        <input type="text" name="detalle" required>
+        
+        <br><br>
+
+        <label>Cantidad de prendas:</label><br>
+        <input type="number" name="cantidad" min="1" value="1" required>
+        
+        <br><br>
+
+        <input type="submit" id="boton" name="btn_enviar" value="Confirmar Donación">
+    </form>
+
+</body>
+</html>
